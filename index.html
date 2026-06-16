@@ -1919,9 +1919,9 @@ async function handleMagicLinkRequest(event) {
   
   try {
     const { error } = await supabaseClient.auth.signInWithOtp({
-      email: email,
-      options: {
-        emailRedirectTo: `${window.location.origin}${window.location.pathname}`,
+  email: email,
+  options: {
+    emailRedirectTo: `https://deinedomain.ch/`,
       },
     });
     
